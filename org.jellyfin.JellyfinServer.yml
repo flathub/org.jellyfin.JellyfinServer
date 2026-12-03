@@ -33,7 +33,6 @@ finish-args:
   - --filesystem=/run/media:ro
   - --share=network
   - --env=PATH=/app/extensions/bin:/app/bin:/usr/bin
-  - --env=LD_LIBRARY_PATH=/app/extensions/lib:/app/lib
 add-extensions:
   org.jellyfin.JellyfinServer.Plugin:
     version: stable
