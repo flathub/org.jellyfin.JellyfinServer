@@ -276,8 +276,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/google/shaderc.git
-        commit: b64fd42c4a2a9d501c47aca5d3571f7673a5e9cc
-        tag: v2026.4
+        commit: a990be083b48bd2357fe0c2db553ca92ac125494
+        tag: v2026.5
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -287,8 +287,8 @@ modules:
       - type: git
         url: https://github.com/KhronosGroup/SPIRV-Tools.git
         dest: third_party/spirv-tools
-        commit: 0539c81f69a3daeb706fd3477dca61435b475156
-        tag: v2026.2
+        commit: 340b4c41f92610d914abbf3754ba2354856a580f
+        tag: v2026.5
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
