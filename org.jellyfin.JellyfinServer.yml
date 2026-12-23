@@ -94,8 +94,8 @@ modules:
         sources:
           - type: git
             url: https://github.com/KhronosGroup/OpenCL-Headers.git
-            commit: 6fe718c31a45fe25151362a72ef041c3a1047cbd
-            tag: v2026.05.29
+            commit: 7bb4d0f409b4f8087e1a978f67f508d6fe9f2e7f
+            tag: v2026.12.21
             x-checker-data:
               type: git
               tag-pattern: ^v([\d.]+)$
