@@ -135,8 +135,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/intel/libvpl.git
-        commit: d77f9195cf495b937631607333288fd917ae8939
-        tag: v2.17.0
+        commit: 614c133fb0996eb3058af8ad297cbe7c8db01b31
+        tag: v2.18.0
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
