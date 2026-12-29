@@ -225,10 +225,10 @@
   },
   {
     "type": "file",
-    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-arm64/10.0.12/microsoft.aspnetcore.app.runtime.linux-arm64.10.0.12.nupkg",
-    "sha512": "a9489cb37d82212ec1c5269cdd4f8b97139a688443b52bb08d4011012d593e82e68444c3e19e45a44135190c732aa8652bb20877457d1ee694e8f096145c3a39",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-arm64/10.0.16/microsoft.aspnetcore.app.runtime.linux-arm64.10.0.16.nupkg",
+    "sha512": "b19ec05ddf0c9aa7b68ddd5360946b57b1300a47c973d6544846f47038683e3381d2e518a7e583c24d96726b9744409da8b08270e613682c83b4f2d0d0cda41d",
     "dest": "nuget-sources",
-    "dest-filename": "microsoft.aspnetcore.app.runtime.linux-arm64.10.0.12.nupkg"
+    "dest-filename": "microsoft.aspnetcore.app.runtime.linux-arm64.10.0.16.nupkg"
   },
   {
     "type": "file",
@@ -617,17 +617,17 @@
   },
   {
     "type": "file",
-    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.host.linux-arm64/10.0.12/microsoft.netcore.app.host.linux-arm64.10.0.12.nupkg",
-    "sha512": "b848ffc37fbe9c79eea94bb4c957795b277972b8d0f49606b964718bc3b0922d3c35a0c4bfa98cd40c0f1a4a7af9e6226e9752350d0d3f0194d86257a343c9e9",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.host.linux-arm64/10.0.16/microsoft.netcore.app.host.linux-arm64.10.0.16.nupkg",
+    "sha512": "d0d18320423e0001e52a5c36e38a759d4708eab58b6856e095567daaa70ac6ff22e0695bcf1f59b6899b63497940e76393ad8a73d17c6449060afe7982b8dc43",
     "dest": "nuget-sources",
-    "dest-filename": "microsoft.netcore.app.host.linux-arm64.10.0.12.nupkg"
+    "dest-filename": "microsoft.netcore.app.host.linux-arm64.10.0.16.nupkg"
   },
   {
     "type": "file",
-    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-arm64/10.0.12/microsoft.netcore.app.runtime.linux-arm64.10.0.12.nupkg",
-    "sha512": "c22ee365f184553b9a8e20f9471fd12f9b064467079f977a514ea8fc7e8885ec431e556968f1ade51e8989c21c10489eb4a01811ab6e30ccec4a7148dba0c86e",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-arm64/10.0.16/microsoft.netcore.app.runtime.linux-arm64.10.0.16.nupkg",
+    "sha512": "720899c79ef1007b7f90e37fa3ea0c91303712668e336614485684e0e37c4d22ed6528e050f863e963876310d5c880b058dbfa7bee0e839ae7ab0be7f07262fb",
     "dest": "nuget-sources",
-    "dest-filename": "microsoft.netcore.app.runtime.linux-arm64.10.0.12.nupkg"
+    "dest-filename": "microsoft.netcore.app.runtime.linux-arm64.10.0.16.nupkg"
   },
   {
     "type": "file",
