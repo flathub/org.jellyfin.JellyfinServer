@@ -154,10 +154,10 @@ modules:
     sources:
       - type: git
         url: https://github.com/intel/vpl-gpu-rt.git
-        commit: 539c5e7878f453ef38942e5c58fe3e4a9e92f0a7
+        commit: 3d5d2cad6a11240a7bf0bb9b82b0a9b5fdfbcab3
         # NOTE: Pick the latest release, not the latest tag.
         #       The latter might not compile.
-        tag: intel-onevpl-26.4.5
+        tag: intel-onevpl-26.4.6
         x-checker-data:
           type: git
           tag-pattern: ^intel-onevpl-([\d.]+)$
